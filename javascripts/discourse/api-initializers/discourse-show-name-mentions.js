@@ -1,4 +1,4 @@
-import { bind } from "discourse-common/utils/decorators";
+import { bind } from "discourse/lib/decorators";
 import { withPluginApi } from "discourse/lib/plugin-api";
 import { addTextDecorateCallback } from "discourse/lib/to-markdown";
 import { updateMentionElement } from "../lib/update-dom-mention";
